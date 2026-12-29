@@ -1,0 +1,8 @@
+Full Name,Email,Mobile,Company Name,Designation,Source,Consent
+Sneha Deshpande,sneha@konkan-exports.example,98222 11001,Konkan Exports,Founder,referral,yes
+Arjun Mehta,ARJUN@satpura.example,9822211002,Satpura Tools,Purchase Manager,event,yes
+Kiran Shetty,kiran.shetty@gmail.com,,Shetty Traders,Buyer,website,no
+Sneha D,sneha@konkan-exports.example,9822211001,Konkan Exports,Founder,website,yes
+Broken Email,not-an-email,9822211003,Test Co,Clerk,advert,yes
+Bad Phone,phone@test.example,12AB,Test Co,Clerk,advert,yes
+Neha Kulkarni,neha@godavari-steel.example,9811111101,Godavari Steel,Director,referral,yes
