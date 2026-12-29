@@ -4,6 +4,7 @@ services:
     name: clientsphere
     runtime: docker
     plan: free
+    region: singapore
     healthCheckPath: /login
     envVars:
       - { key: DATABASE_URL, sync: false } # paste your database's Internal Database URL
